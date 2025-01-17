@@ -25,7 +25,9 @@
   * Create new Security group that allows Inbound SSH for anywhere
 * It will take a few minutes to initialize
 * ![{DA249BDF-3531-41E0-A4FF-AB5638A3365D}](https://github.com/user-attachments/assets/a3ebf2b3-8d36-43c5-83b9-6cfbe3ea6215)
-### Deliverable 4
-* ![{A88BAED0-1FA7-43B8-B5AA-6F0FA63D99CF}](https://github.com/user-attachments/assets/899b6692-3f72-4ac5-a651-3e57f85156ed)
+### Deliverable 4: SSH to Instance  
+* Download the PEM file (found in Details tab on AWS terminal)
+* `ssh -i .\labsuser.pem ec2-user@<public-ip>`
+  * ![{A88BAED0-1FA7-43B8-B5AA-6F0FA63D99CF}](https://github.com/user-attachments/assets/899b6692-3f72-4ac5-a651-3e57f85156ed)
 
 
