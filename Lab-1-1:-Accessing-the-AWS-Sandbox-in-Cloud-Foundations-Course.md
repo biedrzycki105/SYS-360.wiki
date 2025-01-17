@@ -7,7 +7,10 @@
 ## Lab
 ### Deliverable 1: Output from `aws sts get-caller-identity` from AWS terminal
 * ![{7652F510-363B-4633-A2BA-226D2F6263C9}](https://github.com/user-attachments/assets/8daf128c-265f-4436-83c9-aad9ec921240)
-### Deliverable 2
+### Deliverable 2: AWS Console from Sandbox
+* To access the AWS Console, click the AWS button
+  * ![{0DDE4D11-25DC-4981-8023-AD9DAB9F6220}](https://github.com/user-attachments/assets/5fe770aa-9b1f-44a9-9a9d-66923553d7a5)
+
 * ![{7F310B3D-C6C9-4624-A59E-D68000E41FC7}](https://github.com/user-attachments/assets/7db4910e-cfa3-4c36-8ae9-b199d015ca39)
 ### Deliverable 3
 * ![{8CAAA048-1259-41CF-8E30-36AE2777F4DA}](https://github.com/user-attachments/assets/2e1456d3-028e-4ebc-ac57-8da46393cfe0)
