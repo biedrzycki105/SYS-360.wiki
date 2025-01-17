@@ -28,6 +28,6 @@
 ### Deliverable 4: SSH to Instance  
 * Download the PEM file (found in Details tab on AWS terminal)
 * `ssh -i .\labsuser.pem ec2-user@<public-ip>`
-  * ![{A88BAED0-1FA7-43B8-B5AA-6F0FA63D99CF}](https://github.com/user-attachments/assets/899b6692-3f72-4ac5-a651-3e57f85156ed)
+  * ![{972BFDFD-35DC-42F1-B324-1C7DA6718CDA}](https://github.com/user-attachments/assets/5c8f8e5e-5d4e-45ed-b475-b072be4c76e9)
 
 
