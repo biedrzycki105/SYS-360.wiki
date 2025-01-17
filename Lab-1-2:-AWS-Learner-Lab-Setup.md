@@ -1,8 +1,9 @@
 ### Deliverable 1: Create SSH Key Pair
 * To create your key pair:
   * Navigate to the Amazon EC2 Console from the AWS Console (select EC2 from the Services pane)
-  * In the navigation pane, choose Key Pairs.
-  * Choose Create key pair.
+  * In the Resources pane or the Navigation pane choose Key Pairs.
+    * ![{2A7EEB91-7403-4959-8166-70E3DA6F44B4}](https://github.com/user-attachments/assets/0bd693a2-7be1-449e-a0c9-52cb303b50be)
+  * Choose `Create Key Pair`.
   * For Name, enter a descriptive name for the key pair. Amazon EC2 associates the public key with the name that you specify as the key name. A key name can include up to 255 ASCII characters. It can’t include leading or trailing spaces.
   * For File format, choose the format in which to save the private key. To save the private key in a format that can be used with OpenSSH, choose pem. To save the private key in a format that can be used with PuTTY, choose ppk.
   * Choose Create key pair.
