@@ -1,3 +1,10 @@
+## Goals for this lab:
+* Configure your account on the AWS Canvas site
+* Use the AWS Academy Terminal
+* Use the AWS Academy Console
+* Launch an EC2 Instance
+* Use SSH to access EC2 Instance
+
 ### Deliverable 1
 * ![{7652F510-363B-4633-A2BA-226D2F6263C9}](https://github.com/user-attachments/assets/8daf128c-265f-4436-83c9-aad9ec921240)
 ### Deliverable 2
