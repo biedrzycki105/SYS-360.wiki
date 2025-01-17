@@ -5,7 +5,7 @@
 * Launch an EC2 Instance
 * Use SSH to access EC2 Instance
 ## Lab
-### Deliverable 1: Output from "aws sts get-caller-identity" from AWS terminal
+### Deliverable 1: Output from `aws sts get-caller-identity` from AWS terminal
 * ![{7652F510-363B-4633-A2BA-226D2F6263C9}](https://github.com/user-attachments/assets/8daf128c-265f-4436-83c9-aad9ec921240)
 ### Deliverable 2
 * ![{7F310B3D-C6C9-4624-A59E-D68000E41FC7}](https://github.com/user-attachments/assets/7db4910e-cfa3-4c36-8ae9-b199d015ca39)
