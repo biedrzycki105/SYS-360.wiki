@@ -4,3 +4,4 @@
 * [[ Lab 1-2: AWS Learner Lab Setup ]]
 * [[ Lab 2-1: Getting Started with Amazon EC2 ]]
 * [[ Lab 2-2: EC2 Web Server ]]
+* [[ Lab 3-1: AWS CLI ]]
